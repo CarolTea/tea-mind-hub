@@ -216,16 +216,16 @@ export const translations = {
         "A Tea Mind nasce da trajetória de quem estuda, ensina e ajuda a estruturar o mercado do chá no Brasil, ampliando suas possibilidades ao longo de mais de uma década.",
       profiles: [
         {
+          name: "Carla Vicente",
+          titles:
+            "Fundadora · Sommelier de Chá & Tea Barista · Consultora Estratégica & Inteligência de Mercado · Eventos Corporativos & Narrativa de Marca · Especialista em Chás Gelados",
+          initials: "CV",
+        },
+        {
           name: "Carol Tavares",
           titles:
             "Co-fundadora · Sommelier de Chá · Especialista em Drinks com Chás & Harmonizações · Estrategista de Negócios · Diretora de Inovações, Produtos e Negócios",
           initials: "CT",
-        },
-        {
-          name: "Carla Vicente",
-          titles:
-            "Fundadora · Sommelier de Chá & Tea Barista · Especialista em Chás Gelados · Consultora Estratégica & Inteligência de Mercado · Eventos Corporativos & Narrativa de Marca",
-          initials: "CV",
         },
       ],
       cta: "Conheça nossa história →",
@@ -549,16 +549,16 @@ export const translations = {
         "Tea Mind is born from the journey of those who study, teach, and help structure the tea market in Brazil, expanding its possibilities over more than a decade.",
       profiles: [
         {
+          name: "Carla Vicente",
+          titles:
+            "Founder · Tea Sommelier & Tea Barista · Strategic Consultant & Market Intelligence · Corporate Events & Brand Narrative · Iced Tea Specialist",
+          initials: "CV",
+        },
+        {
           name: "Carol Tavares",
           titles:
             "Co-founder · Tea Sommelier · Tea Drinks & Pairings Specialist · Business Strategist · Director of Innovation, Products and Business",
           initials: "CT",
-        },
-        {
-          name: "Carla Vicente",
-          titles:
-            "Founder · Tea Sommelier & Tea Barista · Iced Tea Specialist · Strategic Consultant & Market Intelligence · Corporate Events & Brand Narrative",
-          initials: "CV",
         },
       ],
       cta: "Discover our story →",
@@ -882,16 +882,16 @@ export const translations = {
         "Tea Mind nace de la trayectoria de quienes estudian, enseñan y ayudan a estructurar el mercado del té en Brasil, ampliando sus posibilidades a lo largo de más de una década.",
       profiles: [
         {
+          name: "Carla Vicente",
+          titles:
+            "Fundadora · Sommelier de Té & Tea Barista · Consultora Estratégica & Inteligencia de Mercado · Eventos Corporativos & Narrativa de Marca · Especialista en Tés Helados",
+          initials: "CV",
+        },
+        {
           name: "Carol Tavares",
           titles:
             "Co-fundadora · Sommelier de Té · Especialista en Drinks con Tés y Maridajes · Estratega de Negocios · Directora de Innovación, Productos y Negocios",
           initials: "CT",
-        },
-        {
-          name: "Carla Vicente",
-          titles:
-            "Fundadora · Sommelier de Té & Tea Barista · Especialista en Tés Helados · Consultora Estratégica & Inteligencia de Mercado · Eventos Corporativos & Narrativa de Marca",
-          initials: "CV",
         },
       ],
       cta: "Conoce nuestra historia →",

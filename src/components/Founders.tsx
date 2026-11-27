@@ -1,7 +1,14 @@
 import { useFadeIn } from "@/hooks/useFadeIn";
 import { useLang } from "@/contexts/LanguageContext";
+import { Link } from "react-router-dom";
 import carolImg from "@/assets/carol-tavares.png";
 import carlaImg from "@/assets/carla-vicente.png";
+
+const aboutPath: Record<string, string> = {
+  pt: "/pt/sobre",
+  en: "/about",
+  es: "/es/nosotros",
+};
 
 const founderPhotos: Record<string, string> = {
   CT: carolImg,
@@ -10,7 +17,7 @@ const founderPhotos: Record<string, string> = {
 
 const Founders = () => {
   const { ref, isVisible } = useFadeIn();
-  const { t } = useLang();
+  const { t, lang } = useLang();
 
   return (
     <section id="founders" className="py-32 lg:py-40 bg-background">
@@ -51,9 +58,9 @@ const Founders = () => {
         </div>
 
         <div className="text-center">
-          <a href="#" className="inline-flex items-center px-8 py-3.5 border border-foreground/30 text-foreground text-sm font-sans font-medium tracking-wider uppercase transition-all duration-300 hover:border-foreground/60">
+          <Link to={aboutPath[lang] ?? "/about"} className="inline-flex items-center px-8 py-3.5 border border-foreground/30 text-foreground text-sm font-sans font-medium tracking-wider uppercase transition-all duration-300 hover:border-foreground/60">
             {t.founders.cta}
-          </a>
+          </Link>
         </div>
       </div>
     </section>

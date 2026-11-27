@@ -66,7 +66,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Chá & Tea Barista", "Especialista em Chás Gelados", "Consultora Estratégica & Inteligência de Mercado", "Eventos Corporativos & Narrativa de Marca"],
+      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Chá & Tea Barista", "Consultora Estratégica & Inteligência de Mercado", "Eventos Corporativos & Narrativa de Marca", "Especialista em Chás Gelados"],
       bio: [
         "Carla Vicente tem mais de 10 anos dedicados à formação de profissionais do chá no Brasil. Cofundadora da Chá Pra Quê, construiu ao lado de Carol uma metodologia única, que integra conhecimento técnico e visão de negócio.",
         "Sua experiência corporativa em empresas como Shell e Equinor moldou sua capacidade de criar ambientes de aprendizado organizados, didáticos e de alto nível levados integralmente para o universo do chá. Professora da Associação Brasileira de Sommeliers de Vinho ABS-RJ, assinou o chá da tarde do Metiers Café no Rio de Janeiro e atua em eventos e experiências sensoriais para marcas de luxo. Pós-graduada em Negócios Gestão de Negócios de Vinho.",
@@ -76,7 +76,6 @@ const aboutT = {
       ],
       stats: [
         { value: "13+", label: "anos no mercado do chá" },
-        { value: "", label: "Estrategista de Mercado & Consultoria" },
       ],
       highlight: "Imersão de Negócios de Chá no Sri Lanka · Especialista em Ceylon Tea",
     },
@@ -116,7 +115,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Founder Tea Mind Business Hub", "Tea Sommelier & Tea Barista", "Iced Tea Specialist", "Strategic Consultant & Market Intelligence", "Corporate Events & Brand Narrative"],
+      roles: ["Founder Tea Mind Business Hub", "Tea Sommelier & Tea Barista", "Strategic Consultant & Market Intelligence", "Corporate Events & Brand Narrative", "Iced Tea Specialist"],
       bio: [
         "Carla Vicente has over 10 years dedicated to training tea professionals in Brazil. Co-founder of Chá Pra Quê, she built alongside Carol a unique methodology that integrates technical knowledge and business vision.",
         "Her corporate experience at companies like Shell and Equinor shaped her ability to create organized, didactic, high-level learning environments, fully carried into the tea universe. Professor at ABS-RJ, she curated the afternoon tea at Metiers Café in Rio de Janeiro. Post-graduated in Wine Business Management.",
@@ -126,7 +125,6 @@ const aboutT = {
       ],
       stats: [
         { value: "13+", label: "years in the tea market" },
-        { value: "", label: "Market Strategist & Consulting" },
       ],
       highlight: "Tea Business Immersion in Sri Lanka · Ceylon Tea Specialist",
     },
@@ -166,7 +164,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Té & Tea Barista", "Especialista en Tés Helados", "Consultora Estratégica & Inteligencia de Mercado", "Eventos Corporativos & Narrativa de Marca"],
+      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Té & Tea Barista", "Consultora Estratégica & Inteligencia de Mercado", "Eventos Corporativos & Narrativa de Marca", "Especialista en Tés Helados"],
       bio: [
         "Carla Vicente tiene más de 10 años dedicados a la formación de profesionales del té en Brasil. Cofundadora de Chá Pra Quê, construyó junto a Carol una metodología única que integra conocimiento técnico y visión de negocio.",
         "Su experiencia corporativa en empresas como Shell y Equinor moldeó su capacidad de crear ambientes de aprendizaje organizados, didácticos y de alto nivel. Profesora de ABS-RJ, firmó el té de la tarde del Metiers Café en Río de Janeiro. Posgrado en Gestión de Negocios de Vino.",
@@ -176,7 +174,6 @@ const aboutT = {
       ],
       stats: [
         { value: "13+", label: "años en el mercado del té" },
-        { value: "", label: "Estratega de Mercado & Consultoría" },
       ],
       highlight: "Inmersión de Negocios de Té en Sri Lanka · Especialista en Ceylon Tea",
     },
