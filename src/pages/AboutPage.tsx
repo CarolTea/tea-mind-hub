@@ -57,7 +57,7 @@ const aboutT = {
         "Carol está na interseção entre o chá e os negócios há mais de 13 anos. Co-fundadora da Chá Pra Quê, a primeira escola online de formação profissional de chá com foco empreendedor do Brasil, formou centenas de profissionais e mentorou mais de 100 negócios no mercado do chá.",
         "Especialista em harmonizações extraordinárias, criadora do Método HARCOR e responsável pela concepção criativa de experiências sensoriais que já encantaram clientes de marcas como Miu Miu e State of Mind. Professora da Associação Brasileira de Sommeliers de Vinho ABS-RJ. Pós-graduada em Marketing & Negócios.",
         "Chief Product Manager da Chat Pay Labs, startup de sua criação, Carol transita com naturalidade entre o universo do chá e o ecossistema de tecnologia e inovação, com passagens por hackathons que a tornaram vencedora e referência em criação acelerada de soluções. Essa visão levou ao nascimento do HackaTEA no Tea Fest in Rio, uma experiência singular de criatividade e inovação aplicada ao mercado do chá.",
-        "Na Tea Mind, Carol lidera a visão estratégica e tecnológica, incluindo o desenvolvimento do ecossistema pioneiro de IAs proprietárias para o mercado do chá, criado a partir do capital intelectual construído ao longo de mais de uma década de atuação no setor.",
+        "Na Tea Mind, Carol liderou a concepção estratégica do ecossistema pioneiro de IAs proprietárias, como Sensory AI, Blender AI e Business AI, traduzindo mais de uma década de inteligência de mercado em tecnologia. Seu legado intelectual permanece como base estruturante das principais formações e especializações da casa. Hoje atua como Special Partner em eventos e experiências presenciais selecionadas.",
       ],
       stats: [
         { value: "13+", label: "anos no mercado do chá" },
@@ -66,7 +66,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Co-fundadora Tea Mind Business Hub", "Sommelier de Chá", "Tea Barista", "Especialista em Chás Gelados"],
+      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Chá", "Tea Barista", "Especialista em Chás Gelados"],
       bio: [
         "Carla Vicente tem mais de 10 anos dedicados à formação de profissionais do chá no Brasil. Cofundadora da Chá Pra Quê, construiu ao lado de Carol uma metodologia única, que integra conhecimento técnico e visão de negócio.",
         "Sua experiência corporativa em empresas como Shell, Petrobras e Equinor moldou sua capacidade de criar ambientes de aprendizado organizados, didáticos e de alto nível levados integralmente para o universo do chá. Professora da Associação Brasileira de Sommeliers de Vinho ABS-RJ, assinou o chá da tarde do Metiers Café no Rio de Janeiro e atua em eventos e experiências sensoriais para marcas de luxo. Pós-graduada em Negócios Gestão de Negócios de Vinho.",
@@ -106,7 +106,7 @@ const aboutT = {
         "Carol has been at the intersection of tea and business for over 13 years. Co-founder of Chá Pra Quê, the first online professional tea school with an entrepreneurial focus in Brazil, she has trained hundreds of professionals and mentored over 100 businesses in the tea market.",
         "Specialist in extraordinary pairings, creator of the HARCOR Method, and responsible for the creative conception of sensory experiences that have enchanted clients of brands such as Miu Miu and State of Mind. Professor at ABS-RJ. Post-graduated in Marketing & Business.",
         "Chief Product Manager at Chat Pay Labs, a startup she created, Carol moves naturally between the tea universe and the technology and innovation ecosystem, with hackathon experiences that made her a winner and reference in accelerated solution creation. This vision led to the birth of HackaTEA at Tea Fest in Rio.",
-        "At Tea Mind, Carol leads the strategic and technological vision, including the development of the pioneering proprietary AI ecosystem for the tea market, built from intellectual capital accumulated over more than a decade in the sector.",
+        "At Tea Mind, Carol led the strategic conception of the pioneering proprietary AI ecosystem, including Sensory AI, Blender AI and Business AI, translating more than a decade of market intelligence into technology. Her intellectual legacy remains a foundational part of the Hub's main professional training and specialization programs. Today, she works as a Special Partner in selected in-person events and experiences.",
       ],
       stats: [
         { value: "13+", label: "years in the tea market" },
@@ -115,7 +115,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Co-founder Tea Mind Business Hub", "Tea Sommelier", "Tea Barista", "Iced Tea Specialist"],
+      roles: ["Founder Tea Mind Business Hub", "Tea Sommelier", "Tea Barista", "Iced Tea Specialist"],
       bio: [
         "Carla Vicente has over 10 years dedicated to training tea professionals in Brazil. Co-founder of Chá Pra Quê, she built alongside Carol a unique methodology that integrates technical knowledge and business vision.",
         "Her corporate experience at companies like Shell, Petrobras, and Equinor shaped her ability to create organized, didactic, high-level learning environments, fully carried into the tea universe. Professor at ABS-RJ, she curated the afternoon tea at Metiers Café in Rio de Janeiro. Post-graduated in Wine Business Management.",
@@ -155,7 +155,7 @@ const aboutT = {
         "Carol está en la intersección entre el té y los negocios desde hace más de 13 años. Cofundadora de Chá Pra Quê, la primera escuela online de formación profesional de té con enfoque emprendedor de Brasil, formó cientos de profesionales y mentoreó más de 100 negocios en el mercado del té.",
         "Especialista en armonizaciones extraordinarias, creadora del Método HARCOR y responsable de la concepción creativa de experiencias sensoriales que encantaron a clientes de marcas como Miu Miu y State of Mind. Profesora de ABS-RJ. Posgrado en Marketing & Negocios.",
         "Chief Product Manager de Chat Pay Labs, startup de su creación, Carol transita con naturalidad entre el universo del té y el ecosistema de tecnología e innovación. Esta visión llevó al nacimiento del HackaTEA en Tea Fest in Rio.",
-        "En Tea Mind, Carol lidera la visión estratégica y tecnológica, incluyendo el desarrollo del ecosistema pionero de IAs propietarias para el mercado del té.",
+        "En Tea Mind, Carol lideró la concepción estratégica del ecosistema pionero de IAs propietarias, como Sensory AI, Blender AI y Business AI, traduciendo más de una década de inteligencia de mercado en tecnología. Su legado intelectual sigue siendo una base fundamental de los principales programas de formación y especialización del Hub. Hoy participa como Special Partner en eventos y experiencias presenciales seleccionadas.",
       ],
       stats: [
         { value: "13+", label: "años en el mercado del té" },
@@ -164,7 +164,7 @@ const aboutT = {
     },
     carla: {
       name: "Carla Vicente",
-      roles: ["Cofundadora Tea Mind Business Hub", "Sommelier de Té", "Tea Barista", "Especialista en Tés Helados"],
+      roles: ["Fundadora Tea Mind Business Hub", "Sommelier de Té", "Tea Barista", "Especialista en Tés Helados"],
       bio: [
         "Carla Vicente tiene más de 10 años dedicados a la formación de profesionales del té en Brasil. Cofundadora de Chá Pra Quê, construyó junto a Carol una metodología única que integra conocimiento técnico y visión de negocio.",
         "Su experiencia corporativa en empresas como Shell, Petrobras y Equinor moldeó su capacidad de crear ambientes de aprendizaje organizados, didácticos y de alto nivel. Profesora de ABS-RJ, firmó el té de la tarde del Metiers Café en Río de Janeiro. Posgrado en Gestión de Negocios de Vino.",
@@ -398,8 +398,8 @@ const AboutContent = () => {
       <Navbar />
       <AboutHero />
       <OriginBlock />
-      <FounderBlock founder={t.carol} isDark={true} />
-      <FounderBlock founder={t.carla} isDark={false} imageRight={true} />
+      <FounderBlock founder={t.carla} isDark={true} />
+      <FounderBlock founder={t.carol} isDark={false} imageRight={true} />
       <ClosingBlock />
       <Footer />
     </>
