@@ -224,7 +224,7 @@ export const translations = {
         {
           name: "Carla Vicente",
           titles:
-            "Co-fundadora · Sommelier de Chá · Tea Barista · Especialista em Chás Gelados · Diretora Pedagógica e de Criação",
+            "Fundadora · Sommelier de Chá & Tea Barista · Especialista em Chás Gelados · Consultora Estratégica & Inteligência de Mercado · Eventos Corporativos & Narrativa de Marca",
           initials: "CV",
         },
       ],
@@ -557,7 +557,7 @@ export const translations = {
         {
           name: "Carla Vicente",
           titles:
-            "Co-founder · Tea Sommelier · Tea Barista · Iced Tea Specialist · Pedagogical and Creative Director",
+            "Founder · Tea Sommelier & Tea Barista · Iced Tea Specialist · Strategic Consultant & Market Intelligence · Corporate Events & Brand Narrative",
           initials: "CV",
         },
       ],
@@ -890,7 +890,7 @@ export const translations = {
         {
           name: "Carla Vicente",
           titles:
-            "Co-fundadora · Sommelier de Té · Tea Barista · Especialista en Tés Helados · Directora Pedagógica y de Creación",
+            "Fundadora · Sommelier de Té & Tea Barista · Especialista en Tés Helados · Consultora Estratégica & Inteligencia de Mercado · Eventos Corporativos & Narrativa de Marca",
           initials: "CV",
         },
       ],
