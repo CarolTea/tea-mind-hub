@@ -9,7 +9,7 @@ import tatiana from "@/assets/special-tatiana-cantu.png";
 import raquel from "@/assets/special-raquel-magalhaes.png";
 import sylvia from "@/assets/special-sylvia-perez.png";
 import gaby from "@/assets/special-gaby-godoy.png";
-import carolPigfi from "@/assets/special-carol-tavares.jpeg.asset.json";
+import carolPigfi from "@/assets/special-carol-tavares.jpeg";
 
 const WHATSAPP = "5521981126981";
 
@@ -29,7 +29,7 @@ const copy = {
       {
         name: "Carol Tavares",
         specialty: "CEO PigFi · Co-fundadora Tea Mind · Inovação & Experiências com Chá",
-        img: carolPigfi.url,
+        img: carolPigfi,
         bio: [
           "CEO do PigFi, Carol lidera a empresa unindo tecnologia, produto e negócios. Na Tea Mind, atua como Special Partner em eventos presenciais selecionados, experiências sensoriais e iniciativas de inovação, como o HackaTEA no Tea Fest in Rio.",
           "Sua trajetória de mais de 13 anos entre o chá e os negócios segue presente nas formações e especializações do ecossistema Tea Mind.",
@@ -106,7 +106,7 @@ const copy = {
       {
         name: "Carol Tavares",
         specialty: "CEO PigFi · Co-founder Tea Mind · Innovation & Tea Experiences",
-        img: carolPigfi.url,
+        img: carolPigfi,
         bio: [
           "CEO of PigFi, Carol leads the company combining technology, product and business. At Tea Mind, she acts as a Special Partner in selected in-person events, sensory experiences and innovation initiatives, such as HackaTEA at Tea Fest in Rio.",
           "Her trajectory of over 13 years between tea and business remains present in Tea Mind ecosystem programs and specializations.",
@@ -183,7 +183,7 @@ const copy = {
       {
         name: "Carol Tavares",
         specialty: "CEO PigFi · Co-fundadora Tea Mind · Innovación & Experiencias con Té",
-        img: carolPigfi.url,
+        img: carolPigfi,
         bio: [
           "CEO de PigFi, Carol lidera la empresa uniendo tecnología, producto y negocios. En Tea Mind, actúa como Special Partner en eventos presenciales seleccionados, experiencias sensoriales e iniciativas de innovación, como HackaTEA en Tea Fest in Rio.",
           "Su trayectoria de más de 13 años entre el té y los negocios sigue presente en las formaciones y especializaciones del ecosistema Tea Mind.",
