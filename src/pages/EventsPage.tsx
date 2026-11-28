@@ -60,15 +60,6 @@ const eventsT = {
         { icon: Sparkles, title: "Experiências Sensoriais & Narrativa de Marca", text: "Criamos atmosferas sensoriais memoráveis com curadoria de chás raros e narrativa autoral. Traduzimos a identidade de marcas, coleções e lançamentos em experiências de degustação, nas quais cada chá expressa um conceito." },
       ],
     },
-    diff: {
-      title: "Por que escolher a Tea Mind",
-      items: [
-        "Mais de 13 anos de atuação no mercado do chá, com visão nacional e internacional",
-        "Conhecimento do consumidor brasileiro e leitura estratégica de portfólio",
-        "Curadoria técnica e narrativas de marca traduzidas em experiências sensoriais",
-        "Rigor e sofisticação na execução para marcas de alto valor",
-      ],
-    },
     closing: {
       title: "Vamos dar forma ao seu próximo projeto.",
       text: "Da estratégia de mercado à experiência de marca, converse com a nossa equipe.",
@@ -95,15 +86,6 @@ const eventsT = {
         { icon: Sparkles, title: "Sensory Experiences & Brand Storytelling", text: "We create memorable sensory atmospheres through rare tea curation and original storytelling. We translate brand identities, collections and launches into tasting experiences, where each tea expresses a concept." },
       ],
     },
-    diff: {
-      title: "Why choose Tea Mind",
-      items: [
-        "Over 13 years in the tea market, with Brazilian and international insight",
-        "Brazilian consumer expertise and strategic portfolio assessment",
-        "Technical curation and brand stories translated into sensory experiences",
-        "Precision and sophistication in execution for high-value brands",
-      ],
-    },
     closing: {
       title: "Let's shape your next project.",
       text: "From market strategy to brand experience, speak with our team.",
@@ -128,15 +110,6 @@ const eventsT = {
         { icon: BriefcaseBusiness, title: "Consultoría Estratégica & Inteligencia de Mercado", text: "Evaluamos portafolios según las tendencias de consumo y las preferencias del consumidor brasileño. Orientamos nuevas empresas de té y marcas internacionales en su entrada en Brasil, desde la adaptación de la oferta hasta la creación y el posicionamiento de la marca." },
         { icon: Building2, title: "Formación & Charlas Corporativas", text: "Charlas sensoriales que utilizan el té como herramienta de bienestar en el entorno laboral. Formación a medida para equipos corporativos, hotelería y el sector de A&B." },
         { icon: Sparkles, title: "Experiencias Sensoriales & Narrativa de Marca", text: "Creamos atmósferas sensoriales memorables con curaduría de tés raros y narrativa de autor. Traducimos la identidad de marcas, colecciones y lanzamientos en experiencias de degustación, donde cada té expresa un concepto." },
-      ],
-    },
-    diff: {
-      title: "Por qué elegir Tea Mind",
-      items: [
-        "Más de 13 años en el mercado del té, con visión nacional e internacional",
-        "Conocimiento del consumidor brasileño y evaluación estratégica de portafolio",
-        "Curaduría técnica y narrativas de marca traducidas en experiencias sensoriales",
-        "Rigor y sofisticación en la ejecución para marcas de alto valor",
       ],
     },
     closing: {
@@ -224,25 +197,6 @@ const EventsContent = () => {
               );
             })}
           </div>
-        </div>
-      </section>
-
-      {/* DIFFERENTIATORS */}
-      <section className="py-24 lg:py-32 bg-background">
-        <div className="max-w-4xl mx-auto px-6 lg:px-12">
-          <Fade>
-            <h2 className="font-serif text-2xl md:text-4xl font-medium leading-tight mb-12 text-center">{t.diff.title}</h2>
-          </Fade>
-          <ul className="space-y-5 max-w-3xl mx-auto">
-            {t.diff.items.map((item, i) => (
-              <Fade key={i} delay={100 + i * 100}>
-                <li className="flex items-start gap-4 border-l-2 border-accent pl-6 py-2">
-                  <span className="font-serif text-accent text-lg">0{i + 1}</span>
-                  <span className="font-sans text-base md:text-lg text-foreground/80 leading-relaxed">{item}</span>
-                </li>
-              </Fade>
-            ))}
-          </ul>
         </div>
       </section>
 
