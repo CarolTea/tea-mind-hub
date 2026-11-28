@@ -1,4 +1,4 @@
-import type { Lang } from "./translations";
+import { commercialArchitecture, type Lang } from "./translations";
 
 export interface ProgramData {
   id: string;
@@ -328,13 +328,13 @@ const ptCategories: ProgramCategory[] = [
     programs: [
       {
         id: "arquitetura-comercial",
-        title: "Tea Mind Arquitetura Comercial do Chá",
+        title: "Arquitetura Comercial do Chá",
         shortDescription:
-          "6 encontros práticos para organizar sua marca, fortalecer sua narrativa e apresentar o valor do que você faz.",
+          `${String(commercialArchitecture.sessionCount).padStart(2, "0")} encontros práticos para organizar sua marca, fortalecer sua narrativa e apresentar o valor do que você faz.`,
         mainDescription:
           "Você estudou chá, se aprofundou e construiu conhecimento de verdade. Mas na hora de se apresentar ao mercado, algo trava.",
         bodyText:
-          "O cliente não entende o valor. A proposta não convence. E você vende menos do que poderia entregar.\n\n**O problema não está no que você sabe. Está na forma como apresenta o que sabe.**\n\nA Arquitetura Comercial do Chá é um programa de **6 encontros práticos** para profissionais do chá que querem organizar sua marca, fortalecer sua narrativa e construir uma apresentação comercial que sustente, de forma elegante e profissional, o valor do que fazem.\n\nTudo aquilo que uma agência cobraria **mais de R$ 15.000** para entregar, aqui você constrói com acompanhamento real, de forma prática, simples e estratégica.",
+          `O cliente não entende o valor. A proposta não convence. E você vende menos do que poderia entregar.\n\n**O problema não está no que você sabe. Está na forma como apresenta o que sabe.**\n\nO Arquitetura Comercial do Chá é um programa de **${String(commercialArchitecture.sessionCount).padStart(2, "0")} encontros práticos** para profissionais do chá que querem organizar sua marca, fortalecer sua narrativa e construir uma apresentação comercial que sustente, de forma elegante e profissional, o valor do que fazem.\n\nTudo aquilo que uma agência cobraria **mais de R$ 15.000** para entregar, aqui você constrói com acompanhamento real, de forma prática, simples e estratégica.`,
         forWhoIntro: ptCommon.forWhoIntro,
         forWhoItems: [
           "Já tem conhecimento em chá, mas ainda não consegue comunicar o valor do seu trabalho",
@@ -356,6 +356,7 @@ const ptCategories: ProgramCategory[] = [
         directionTitle: "Tecnologia a favor da sua marca, com Carol Tavares",
         directionText:
           "O programa conta com a condução de Carol Tavares, especialista em tecnologia e inovação, que simplifica todo o processo de criação das entregas. Mesmo quem não entende nada de tecnologia constrói seu manual, portfólio, cartão digital e página profissional com autonomia e segurança.\n\nSe você já tem conhecimento em chá e quer transformar isso em presença comercial de verdade, esse é o seu próximo passo.",
+        hotmartUrl: commercialArchitecture.hotmartUrl,
         cta: ptCommon.cta,
       },
       {
@@ -622,13 +623,13 @@ const enCategories: ProgramCategory[] = [
     programs: [
       {
         id: "arquitetura-comercial",
-        title: "Tea Mind Commercial Architecture for Tea",
+        title: "Commercial Architecture for Tea",
         shortDescription:
-          "6 hands-on sessions to organize your brand, strengthen your narrative and present the value of what you do.",
+          `${String(commercialArchitecture.sessionCount).padStart(2, "0")} hands-on sessions to organize your brand, strengthen your narrative and present the value of what you do.`,
         mainDescription:
           "You studied tea, went deep and built real knowledge. But when it is time to present yourself to the market, something gets stuck.",
         bodyText:
-          "The client does not see the value. The proposal does not convince. And you sell less than you could deliver.\n\n**The problem is not what you know. It is how you present what you know.**\n\nCommercial Architecture for Tea is a program of **6 hands-on sessions** for tea professionals who want to organize their brand, strengthen their narrative and build a commercial presentation that elegantly and professionally sustains the value of their work.\n\nEverything an agency would charge **over R$ 15,000** to deliver, you build here with real guidance, in a practical, simple and strategic way.",
+          `The client does not see the value. The proposal does not convince. And you sell less than you could deliver.\n\n**The problem is not what you know. It is how you present what you know.**\n\nCommercial Architecture for Tea is a program of **${String(commercialArchitecture.sessionCount).padStart(2, "0")} hands-on sessions** for tea professionals who want to organize their brand, strengthen their narrative and build a commercial presentation that elegantly and professionally sustains the value of their work.\n\nEverything an agency would charge **over R$ 15,000** to deliver, you build here with real guidance, in a practical, simple and strategic way.`,
         forWhoIntro: enCommon.forWhoIntro,
         forWhoItems: [
           "Already have tea knowledge but cannot yet communicate the value of their work",
@@ -650,6 +651,7 @@ const enCategories: ProgramCategory[] = [
         directionTitle: "Technology working for your brand, with Carol Tavares",
         directionText:
           "The program is led by Carol Tavares, a technology and innovation specialist who simplifies the entire creation process. Even those who know nothing about technology build their manual, portfolio, digital card and professional page with autonomy and confidence.\n\nIf you already have tea knowledge and want to turn it into a real commercial presence, this is your next step.",
+        hotmartUrl: commercialArchitecture.hotmartUrl,
         cta: enCommon.cta,
       },
       {
@@ -916,13 +918,13 @@ const esCategories: ProgramCategory[] = [
     programs: [
       {
         id: "arquitetura-comercial",
-        title: "Tea Mind Arquitectura Comercial del Té",
+        title: "Arquitectura Comercial del Té",
         shortDescription:
-          "6 encuentros prácticos para organizar tu marca, fortalecer tu narrativa y presentar el valor de lo que haces.",
+          `${String(commercialArchitecture.sessionCount).padStart(2, "0")} encuentros prácticos para organizar tu marca, fortalecer tu narrativa y presentar el valor de lo que haces.`,
         mainDescription:
           "Estudiaste té, profundizaste y construiste conocimiento de verdad. Pero a la hora de presentarte al mercado, algo se traba.",
         bodyText:
-          "El cliente no entiende el valor. La propuesta no convence. Y vendes menos de lo que podrías entregar.\n\n**El problema no está en lo que sabes. Está en la forma en que presentas lo que sabes.**\n\nArquitectura Comercial del Té es un programa de **6 encuentros prácticos** para profesionales del té que quieren organizar su marca, fortalecer su narrativa y construir una presentación comercial que sostenga, de forma elegante y profesional, el valor de lo que hacen.\n\nTodo aquello que una agencia cobraría **más de R$ 15.000** por entregar, aquí lo construyes con acompañamiento real, de forma práctica, simple y estratégica.",
+          `El cliente no entiende el valor. La propuesta no convence. Y vendes menos de lo que podrías entregar.\n\n**El problema no está en lo que sabes. Está en la forma en que presentas lo que sabes.**\n\nArquitectura Comercial del Té es un programa de **${String(commercialArchitecture.sessionCount).padStart(2, "0")} encuentros prácticos** para profesionales del té que quieren organizar su marca, fortalecer su narrativa y construir una presentación comercial que sostenga, de forma elegante y profesional, el valor de lo que hacen.\n\nTodo aquello que una agencia cobraría **más de R$ 15.000** por entregar, aquí lo construyes con acompañamiento real, de forma práctica, simple y estratégica.`,
         forWhoIntro: esCommon.forWhoIntro,
         forWhoItems: [
           "Ya tiene conocimiento en té, pero aún no logra comunicar el valor de su trabajo",
@@ -944,6 +946,7 @@ const esCategories: ProgramCategory[] = [
         directionTitle: "Tecnología a favor de tu marca, con Carol Tavares",
         directionText:
           "El programa cuenta con la conducción de Carol Tavares, especialista en tecnología e innovación, que simplifica todo el proceso de creación. Incluso quien no entiende nada de tecnología construye su manual, portafolio, tarjeta digital y página profesional con autonomía y seguridad.\n\nSi ya tienes conocimiento en té y quieres transformarlo en presencia comercial de verdad, este es tu próximo paso.",
+        hotmartUrl: commercialArchitecture.hotmartUrl,
         cta: esCommon.cta,
       },
       {
