@@ -33,8 +33,8 @@ export const translations = {
         aceleracao: {
           label: "Programas de Aceleração",
           items: [
-            { label: "Sprint Smart", anchor: "sprint" },
-            { label: "Arquitetura Comercial", anchor: "arquitetura-comercial", comingSoon: true },
+            { label: "Arquitetura Comercial", anchor: "arquitetura-comercial" },
+            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
           ],
         },
         comingSoonLabel: "em breve",
@@ -127,8 +127,8 @@ export const translations = {
           description:
             "Diagnóstico estratégico e estruturação para empreendedores que já iniciaram e precisam reorganizar a base do negócio.",
           items: [
-            { id: "sprint", title: "Tea Mind Sprint Smart", description: "Para quem já começou mas ainda não tem clareza nem segurança sobre o que está construindo." },
-            { id: "arquitetura-comercial", title: "Tea Mind Arquitetura Comercial", description: "Programa de aceleração comercial para negócios de chá.", comingSoon: true },
+            { id: "arquitetura-comercial", title: "Tea Mind Arquitetura Comercial do Chá", description: "6 encontros práticos para organizar sua marca, narrativa e apresentação comercial." },
+            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Novo programa de aceleração da Tea Mind.", comingSoon: true },
           ],
         },
       ],
@@ -298,7 +298,7 @@ export const translations = {
       programsList: [
         "Atuação com Chá",
         "Laboratório de Marcas",
-        "Sprint Smart",
+        "Arquitetura Comercial",
         "Full Experience",
         "Neurogastronomia",
       ],
@@ -365,8 +365,8 @@ export const translations = {
         aceleracao: {
           label: "Acceleration Programs",
           items: [
-            { label: "Sprint Smart", anchor: "sprint" },
-            { label: "Commercial Architecture", anchor: "arquitetura-comercial", comingSoon: true },
+            { label: "Commercial Architecture", anchor: "arquitetura-comercial" },
+            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
           ],
         },
         comingSoonLabel: "coming soon",
@@ -459,8 +459,8 @@ export const translations = {
           description:
             "Strategic diagnosis and structuring for entrepreneurs who have already started and need to reorganize the foundation of the business.",
           items: [
-            { id: "sprint", title: "Tea Mind Sprint Smart", description: "For those who have already started but still lack clarity or confidence about what they're building." },
-            { id: "arquitetura-comercial", title: "Tea Mind Commercial Architecture", description: "Commercial acceleration program for tea businesses.", comingSoon: true },
+            { id: "arquitetura-comercial", title: "Tea Mind Commercial Architecture for Tea", description: "6 hands-on sessions to organize your brand, narrative and commercial presentation." },
+            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Tea Mind's new acceleration program.", comingSoon: true },
           ],
         },
       ],
@@ -631,7 +631,7 @@ export const translations = {
       programsList: [
         "Working with Tea",
         "Tea Brand Lab",
-        "Sprint Smart",
+        "Commercial Architecture",
         "Full Experience",
         "Neurogastronomy",
       ],
@@ -698,8 +698,8 @@ export const translations = {
         aceleracao: {
           label: "Programas de Aceleración",
           items: [
-            { label: "Sprint Smart", anchor: "sprint" },
-            { label: "Arquitectura Comercial", anchor: "arquitetura-comercial", comingSoon: true },
+            { label: "Arquitectura Comercial", anchor: "arquitetura-comercial" },
+            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
           ],
         },
         comingSoonLabel: "próximamente",
@@ -792,8 +792,8 @@ export const translations = {
           description:
             "Diagnóstico estratégico y estructuración para emprendedores que ya iniciaron y necesitan reorganizar la base del negocio.",
           items: [
-            { id: "sprint", title: "Tea Mind Sprint Smart", description: "Para quienes ya comenzaron pero aún no tienen claridad ni seguridad sobre lo que están construyendo." },
-            { id: "arquitetura-comercial", title: "Tea Mind Arquitectura Comercial", description: "Programa de aceleración comercial para negocios de té.", comingSoon: true },
+            { id: "arquitetura-comercial", title: "Tea Mind Arquitectura Comercial del Té", description: "6 encuentros prácticos para organizar tu marca, narrativa y presentación comercial." },
+            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Nuevo programa de aceleración de Tea Mind.", comingSoon: true },
           ],
         },
       ],
@@ -964,7 +964,7 @@ export const translations = {
       programsList: [
         "Actuación con Té",
         "Laboratorio de Marcas",
-        "Sprint Smart",
+        "Arquitectura Comercial",
         "Full Experience",
         "Neurogastronomía",
       ],

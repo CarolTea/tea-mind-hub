@@ -281,7 +281,17 @@ const ProgramSection = ({ program, isDark, forWhoTitle, includesTitle }: { progr
         {/* CTA */}
         <Fade>
           <div className="flex flex-col sm:flex-row gap-4 justify-center flex-wrap">
-            {program.hotmartUrl && (
+            {program.soldOutLabel && (
+              <span
+                aria-disabled="true"
+                className={`inline-flex items-center justify-center px-8 py-3.5 border text-sm font-sans font-medium tracking-wider uppercase cursor-not-allowed ${
+                  isDark ? "border-primary-foreground/30 text-primary-foreground/60" : "border-foreground/20 text-foreground/50"
+                }`}
+              >
+                {program.soldOutLabel}
+              </span>
+            )}
+            {!program.soldOutLabel && program.hotmartUrl && (
               <a
                 href={program.hotmartUrl}
                 target="_blank"

@@ -18,6 +18,7 @@ export interface ProgramData {
   comingSoon?: boolean;
   contentUrls?: { label: string; url: string }[];
   hotmartUrl?: string;
+  soldOutLabel?: string;
 }
 
 export interface ProgramCategory {
@@ -314,10 +315,7 @@ const ptCategories: ProgramCategory[] = [
         directionText:
           "Raquel Magalhães é Special Partner Tea Mind. Sommelière de Chá, Nutricionista, Especialista em Fitoterapia e Ayurveda & Criadora do método SENSO para Neurogastronomia. Professora convidada do Le Cordon Bleu Rio de Janeiro, e colunista da revista Casa e Jardim.\n\nSua atuação une olhar técnico, sensibilidade e repertório botânico na construção de experiências mais profundas com chás e ervas.\n\nNesta especialização, Raquel, Carol Tavares e Carla Vicente ensinam como você pode se tornar um Especialista e Consultor em Neurogastronomia, seja para prestar consultoria em diversas áreas ou levar sua marca e serviços a um novo patamar.",
         cta: ptCommon.cta,
-        hotmartUrl: "https://pay.hotmart.com/Q104515097L",
-        contentUrls: [
-          { label: "Conheça o conteúdo programático", url: "https://gamma.app/docs/Ementa-do-curso-Especializacao-em-Neurogastronomia-de-Chas-e-Erva-lxck8rqewiuht96" },
-        ],
+        soldOutLabel: "Vagas Encerradas",
       },
     ],
   },
@@ -329,47 +327,43 @@ const ptCategories: ProgramCategory[] = [
       "Diagnóstico estratégico e estruturação para empreendedores que já iniciaram, mas precisam reorganizar a base do negócio com mais clareza, segurança e direção.",
     programs: [
       {
-        id: "sprint",
-        title: "Tea Mind Sprint Smart",
+        id: "arquitetura-comercial",
+        title: "Tea Mind Arquitetura Comercial do Chá",
         shortDescription:
-          "Para quem já começou mas ainda não tem clareza nem segurança sobre o que está construindo.",
+          "6 encontros práticos para organizar sua marca, fortalecer sua narrativa e apresentar o valor do que você faz.",
         mainDescription:
-          "Nosso programa de diagnóstico estratégico e redirecionamento para quem já começou a investir no seu negócio de chá, mas ainda não tem clareza nem segurança sobre o que está construindo.",
+          "Você estudou chá, se aprofundou e construiu conhecimento de verdade. Mas na hora de se apresentar ao mercado, algo trava.",
         bodyText:
-          "Um dos erros mais comuns de quem começa no mercado do chá é tentar vender antes de entender a fatia do mercado que deseja ocupar.\n\nProduto, embalagem e divulgação podem até dar a sensação de avanço, mas negócios consistentes nascem de outra lógica: mercado, estratégia, produto, posicionamento e só então venda.\n\nO Sprint foi desenhado exatamente para corrigir essa inversão: trazer clareza, reorganizar prioridades e estruturar decisões com mais inteligência, antes que mais tempo, energia e dinheiro sejam investidos no lugar errado.",
+          "O cliente não entende o valor. A proposta não convence. E você vende menos do que poderia entregar.\n\n**O problema não está no que você sabe. Está na forma como apresenta o que sabe.**\n\nA Arquitetura Comercial do Chá é um programa de **6 encontros práticos** para profissionais do chá que querem organizar sua marca, fortalecer sua narrativa e construir uma apresentação comercial que sustente, de forma elegante e profissional, o valor do que fazem.\n\nTudo aquilo que uma agência cobraria **mais de R$ 15.000** para entregar, aqui você constrói com acompanhamento real, de forma prática, simples e estratégica.",
         forWhoIntro: ptCommon.forWhoIntro,
         forWhoItems: [
-          "Já começou a investir em produto, embalagem, marketing, operação ou imagem, mas ainda não estruturou o negócio com base estratégica",
-          "Sente que está fazendo muitas coisas ao mesmo tempo, sem clareza do que realmente precisa priorizar",
-          "Entrou em execução antes de compreender mercado, produto, posicionamento e lógica de negócio",
-          "Deseja revisar decisões antes de continuar investindo tempo, energia e dinheiro",
-          "Precisa de uma leitura estratégica do que já construiu e do que precisa corrigir",
-          "Quer sair do improviso e reorganizar o negócio com mais segurança",
+          "Já tem conhecimento em chá, mas ainda não consegue comunicar o valor do seu trabalho",
+          "Sente que suas propostas não convencem e que vende menos do que poderia entregar",
+          "Quer organizar marca, narrativa e apresentação comercial com mais profissionalismo",
+          "Deseja transformar conhecimento em presença comercial de verdade",
         ],
-        includesTitle: ptCommon.includesLabel,
+        includesTitle: "Ao final do programa, você terá",
         includesItems: [
-          "Formulário de análise do negócio",
-          "Documento devolutivo com diagnóstico",
-          "3 sessões estratégicas",
-          "30 dias de suporte via WhatsApp",
-          "30 dias de acesso à IA de Negócios",
-          "Um curso de chá para quem ainda precisa consolidar a base de conhecimento do setor",
-          "Um material digital de apoio à estruturação de negócios de chá",
+          "Manual de Marca: paleta, arquétipo, tom de voz e direção de comunicação",
+          "Portfólio Comercial: seus serviços, produtos e experiências apresentados com clareza",
+          "Pitch de Vendas: uma forma simples e natural de explicar o que você faz e despertar interesse",
+          "Script de Apresentação: um roteiro para WhatsApp, e-mail, reuniões e propostas",
+          "Bio Profissional: estratégica e objetiva para clientes em potencial",
+          "Cartão Digital: para apresentar seu trabalho em qualquer contexto",
+          "Página Profissional: reunindo sua apresentação, portfólio e formas de contato",
         ],
         formationText: "",
-        directionTitle: "Como funciona o direcionamento",
+        directionTitle: "Tecnologia a favor da sua marca, com Carol Tavares",
         directionText:
-          "O Sprint começa com uma análise do negócio para entender o que já foi feito, o que foi investido, quais decisões precisam ser revistas e onde estão os principais gargalos.\n\nA partir disso, o aluno recebe um diagnóstico devolutivo e percorre três sessões estratégicas voltadas a reorganizar prioridades, corrigir a base do negócio e orientar próximos passos mais seguros e coerentes com a realidade atual.",
+          "O programa conta com a condução de Carol Tavares, especialista em tecnologia e inovação, que simplifica todo o processo de criação das entregas. Mesmo quem não entende nada de tecnologia constrói seu manual, portfólio, cartão digital e página profissional com autonomia e segurança.\n\nSe você já tem conhecimento em chá e quer transformar isso em presença comercial de verdade, esse é o seu próximo passo.",
         cta: ptCommon.cta,
-        hotmartUrl: "https://pay.hotmart.com/T104679445G",
       },
       {
-        id: "arquitetura-comercial",
-        title: "Tea Mind Arquitetura Comercial",
-        shortDescription:
-          "Programa de aceleração comercial para negócios de chá. Em desenvolvimento.",
+        id: "next-move-2027",
+        title: "Tea Mind Next Move 2027",
+        shortDescription: "Novo programa de aceleração da Tea Mind. Em breve.",
         mainDescription:
-          "Programa de aceleração comercial para negócios de chá em estágio de estruturação e crescimento.",
+          "Um novo programa de aceleração para quem quer se posicionar com estratégia no próximo ciclo do mercado do chá.",
         bodyText: "",
         forWhoIntro: "",
         forWhoItems: [],
@@ -615,6 +609,7 @@ const enCategories: ProgramCategory[] = [
         directionText:
           "Class 1, Foundations of Sensory Analysis. Class 2, Foundations of Neurogastronomy. Class 3, The 5 Senses and Neurogastronomy. Class 4, Eating Behavior. Class 5, Sensory Phytochemistry. Class 6, Camellia sinensis in the Context of Neurogastronomy. Class 7, Pairing Based on Neurogastronomy. Class 8, Sensory Design and Professional Positioning.\n\nLed by Raquel Magalhães (creator of the SENSO Method, guest professor at Le Cordon Bleu Rio de Janeiro), Carol Tavares, and Carla Vicente.",
         cta: enCommon.cta,
+        soldOutLabel: "Enrollment Closed",
       },
     ],
   },
@@ -626,46 +621,43 @@ const enCategories: ProgramCategory[] = [
       "Strategic diagnosis and structuring for entrepreneurs who have already started but need to reorganize the business foundation with more clarity, confidence, and direction.",
     programs: [
       {
-        id: "sprint",
-        title: "Tea Mind Sprint Smart",
+        id: "arquitetura-comercial",
+        title: "Tea Mind Commercial Architecture for Tea",
         shortDescription:
-          "For those who have already started but still lack clarity or confidence about what they're building.",
+          "6 hands-on sessions to organize your brand, strengthen your narrative and present the value of what you do.",
         mainDescription:
-          "Our strategic diagnosis and redirection program for those who have already started investing in their tea business but still lack clarity or confidence about what they're building.",
+          "You studied tea, went deep and built real knowledge. But when it is time to present yourself to the market, something gets stuck.",
         bodyText:
-          "One of the most common mistakes for those entering the tea market is trying to sell before understanding which market segment they want to occupy.\n\nProduct, packaging, and promotion may give a sense of progress, but consistent businesses are born from another logic: market, strategy, product, positioning, and only then sales.\n\nThe Sprint was designed exactly to correct this inversion: to bring clarity, reorganize priorities, and structure decisions with more intelligence, before more time, energy, and money are invested in the wrong place.",
+          "The client does not see the value. The proposal does not convince. And you sell less than you could deliver.\n\n**The problem is not what you know. It is how you present what you know.**\n\nCommercial Architecture for Tea is a program of **6 hands-on sessions** for tea professionals who want to organize their brand, strengthen their narrative and build a commercial presentation that elegantly and professionally sustains the value of their work.\n\nEverything an agency would charge **over R$ 15,000** to deliver, you build here with real guidance, in a practical, simple and strategic way.",
         forWhoIntro: enCommon.forWhoIntro,
         forWhoItems: [
-          "Have already started investing in product, packaging, marketing, operations, or image, but haven't structured the business with a strategic foundation",
-          "Feel they're doing too many things at once, without clarity on what really needs to be prioritized",
-          "Went into execution before understanding market, product, positioning, and business logic",
-          "Want to review decisions before continuing to invest time, energy, and money",
-          "Need a strategic reading of what they've built and what needs to be corrected",
-          "Want to leave improvisation behind and reorganize the business with more confidence",
+          "Already have tea knowledge but cannot yet communicate the value of their work",
+          "Feel their proposals do not convince and that they sell less than they could deliver",
+          "Want to organize brand, narrative and commercial presentation more professionally",
+          "Wish to turn knowledge into a real commercial presence",
         ],
-        includesTitle: enCommon.includesLabel,
+        includesTitle: "By the end of the program, you will have",
         includesItems: [
-          "Business analysis form",
-          "Diagnostic feedback document",
-          "3 strategic sessions",
-          "30 days of WhatsApp support",
-          "30 days of access to Business AI",
-          "A tea course for those who still need to consolidate the sector's knowledge base",
-          "A digital support material for structuring tea businesses",
+          "Brand Manual: palette, archetype, tone of voice and communication direction",
+          "Commercial Portfolio: your services, products and experiences presented with clarity",
+          "Sales Pitch: a simple, natural way to explain what you do and spark interest",
+          "Presentation Script: a guide for WhatsApp, email, meetings and proposals",
+          "Professional Bio: strategic and objective for potential clients",
+          "Digital Card: to present your work in any context",
+          "Professional Page: bringing together your presentation, portfolio and contact options",
         ],
         formationText: "",
-        directionTitle: "How the guidance works",
+        directionTitle: "Technology working for your brand, with Carol Tavares",
         directionText:
-          "The Sprint begins with a business analysis to understand what has already been done, what has been invested, which decisions need to be revised, and where the main bottlenecks are.\n\nFrom there, the student receives diagnostic feedback and goes through three strategic sessions focused on reorganizing priorities, correcting the business foundation, and guiding safer and more coherent next steps aligned with the current reality.",
+          "The program is led by Carol Tavares, a technology and innovation specialist who simplifies the entire creation process. Even those who know nothing about technology build their manual, portfolio, digital card and professional page with autonomy and confidence.\n\nIf you already have tea knowledge and want to turn it into a real commercial presence, this is your next step.",
         cta: enCommon.cta,
       },
       {
-        id: "arquitetura-comercial",
-        title: "Tea Mind Commercial Architecture",
-        shortDescription:
-          "Commercial acceleration program for tea businesses. In development.",
+        id: "next-move-2027",
+        title: "Tea Mind Next Move 2027",
+        shortDescription: "Tea Mind's new acceleration program. Coming soon.",
         mainDescription:
-          "Commercial acceleration program for tea businesses in structuring and growth stages.",
+          "A new acceleration program for those who want to position themselves strategically in the next cycle of the tea market.",
         bodyText: "",
         forWhoIntro: "",
         forWhoItems: [],
@@ -911,6 +903,7 @@ const esCategories: ProgramCategory[] = [
         directionText:
           "Clase 1, Fundamentos del Análisis Sensorial. Clase 2, Fundamentos de la Neurogastronomía. Clase 3, Los 5 Sentidos y la Neurogastronomía. Clase 4, Comportamiento Alimentario. Clase 5, Fitoquímica Sensorial. Clase 6, Camellia sinensis en el contexto de la Neurogastronomía. Clase 7, Maridaje basado en Neurogastronomía. Clase 8, Diseño Sensorial y Posicionamiento Profesional.\n\nConducida por Raquel Magalhães (creadora del Método SENSO, profesora invitada del Le Cordon Bleu Río de Janeiro), Carol Tavares y Carla Vicente.",
         cta: esCommon.cta,
+        soldOutLabel: "Inscripciones Cerradas",
       },
     ],
   },
@@ -922,46 +915,43 @@ const esCategories: ProgramCategory[] = [
       "Diagnóstico estratégico y estructuración para emprendedores que ya iniciaron, pero necesitan reorganizar la base del negocio con más claridad, seguridad y dirección.",
     programs: [
       {
-        id: "sprint",
-        title: "Tea Mind Sprint Smart",
+        id: "arquitetura-comercial",
+        title: "Tea Mind Arquitectura Comercial del Té",
         shortDescription:
-          "Para quienes ya comenzaron pero aún no tienen claridad ni seguridad sobre lo que están construyendo.",
+          "6 encuentros prácticos para organizar tu marca, fortalecer tu narrativa y presentar el valor de lo que haces.",
         mainDescription:
-          "Nuestro programa de diagnóstico estratégico y redireccionamiento para quienes ya comenzaron a invertir en su negocio de té, pero aún no tienen claridad ni seguridad sobre lo que están construyendo.",
+          "Estudiaste té, profundizaste y construiste conocimiento de verdad. Pero a la hora de presentarte al mercado, algo se traba.",
         bodyText:
-          "Uno de los errores más comunes de quienes comienzan en el mercado del té es intentar vender antes de entender qué segmento del mercado desean ocupar.\n\nProducto, empaque y divulgación pueden dar la sensación de avance, pero los negocios consistentes nacen de otra lógica: mercado, estrategia, producto, posicionamiento y solo entonces venta.\n\nEl Sprint fue diseñado exactamente para corregir esa inversión: traer claridad, reorganizar prioridades y estructurar decisiones con más inteligencia, antes de que más tiempo, energía y dinero se inviertan en el lugar equivocado.",
+          "El cliente no entiende el valor. La propuesta no convence. Y vendes menos de lo que podrías entregar.\n\n**El problema no está en lo que sabes. Está en la forma en que presentas lo que sabes.**\n\nArquitectura Comercial del Té es un programa de **6 encuentros prácticos** para profesionales del té que quieren organizar su marca, fortalecer su narrativa y construir una presentación comercial que sostenga, de forma elegante y profesional, el valor de lo que hacen.\n\nTodo aquello que una agencia cobraría **más de R$ 15.000** por entregar, aquí lo construyes con acompañamiento real, de forma práctica, simple y estratégica.",
         forWhoIntro: esCommon.forWhoIntro,
         forWhoItems: [
-          "Ya comenzaron a invertir en producto, empaque, marketing, operación o imagen, pero no estructuraron el negocio con base estratégica",
-          "Sienten que están haciendo muchas cosas al mismo tiempo, sin claridad de lo que realmente necesitan priorizar",
-          "Entraron en ejecución antes de comprender mercado, producto, posicionamiento y lógica de negocio",
-          "Desean revisar decisiones antes de continuar invirtiendo tiempo, energía y dinero",
-          "Necesitan una lectura estratégica de lo que ya construyeron y lo que necesita corregirse",
-          "Quieren salir de la improvisación y reorganizar el negocio con más seguridad",
+          "Ya tiene conocimiento en té, pero aún no logra comunicar el valor de su trabajo",
+          "Siente que sus propuestas no convencen y que vende menos de lo que podría entregar",
+          "Quiere organizar marca, narrativa y presentación comercial con más profesionalismo",
+          "Desea transformar conocimiento en presencia comercial de verdad",
         ],
-        includesTitle: esCommon.includesLabel,
+        includesTitle: "Al final del programa, tendrás",
         includesItems: [
-          "Formulario de análisis del negocio",
-          "Documento devolutivo con diagnóstico",
-          "3 sesiones estratégicas",
-          "30 días de soporte vía WhatsApp",
-          "30 días de acceso a Business AI",
-          "Un curso de té para quienes aún necesitan consolidar la base de conocimiento del sector",
-          "Un material digital de apoyo a la estructuración de negocios de té",
+          "Manual de Marca: paleta, arquetipo, tono de voz y dirección de comunicación",
+          "Portafolio Comercial: tus servicios, productos y experiencias presentados con claridad",
+          "Pitch de Ventas: una forma simple y natural de explicar lo que haces y despertar interés",
+          "Guion de Presentación: una guía para WhatsApp, e-mail, reuniones y propuestas",
+          "Bio Profesional: estratégica y objetiva para clientes potenciales",
+          "Tarjeta Digital: para presentar tu trabajo en cualquier contexto",
+          "Página Profesional: reuniendo tu presentación, portafolio y formas de contacto",
         ],
         formationText: "",
-        directionTitle: "Cómo funciona el direccionamiento",
+        directionTitle: "Tecnología a favor de tu marca, con Carol Tavares",
         directionText:
-          "El Sprint comienza con un análisis del negocio para entender lo que ya se hizo, lo que se invirtió, cuáles decisiones necesitan revisarse y dónde están los principales cuellos de botella.\n\nA partir de eso, el alumno recibe un diagnóstico devolutivo y recorre tres sesiones estratégicas enfocadas en reorganizar prioridades, corregir la base del negocio y orientar próximos pasos más seguros y coherentes con la realidad actual.",
+          "El programa cuenta con la conducción de Carol Tavares, especialista en tecnología e innovación, que simplifica todo el proceso de creación. Incluso quien no entiende nada de tecnología construye su manual, portafolio, tarjeta digital y página profesional con autonomía y seguridad.\n\nSi ya tienes conocimiento en té y quieres transformarlo en presencia comercial de verdad, este es tu próximo paso.",
         cta: esCommon.cta,
       },
       {
-        id: "arquitetura-comercial",
-        title: "Tea Mind Arquitectura Comercial",
-        shortDescription:
-          "Programa de aceleración comercial para negocios de té. En desarrollo.",
+        id: "next-move-2027",
+        title: "Tea Mind Next Move 2027",
+        shortDescription: "Nuevo programa de aceleración de Tea Mind. Próximamente.",
         mainDescription:
-          "Programa de aceleración comercial para negocios de té en etapa de estructuración y crecimiento.",
+          "Un nuevo programa de aceleración para quienes quieren posicionarse con estrategia en el próximo ciclo del mercado del té.",
         bodyText: "",
         forWhoIntro: "",
         forWhoItems: [],
