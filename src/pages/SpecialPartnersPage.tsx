@@ -36,6 +36,15 @@ const copy = {
         ],
       },
       {
+        name: "Gaby Godoy",
+        specialty: "Empresária · Experiências com Chá",
+        img: gaby,
+        bio: [
+          "Empresária e especialista em experiências com chá, possui uma trajetória sólida como franqueada da Tea Shop no Rio de Janeiro, unindo gestão, vendas, hospitalidade e o encantamento do cliente.",
+          "Parceira da Tea Mind em eventos gastronômicos, treinamentos e experiências premium, incluindo projetos para o Fairmont Rio de Janeiro Copacabana, Métiers Café na Casa Roberto Marinho, Pâtisserie Le Witt e Peixoto Sushi, integra o programa de aprimoramento Eventos e Experiências com Chá, trazendo sua expertise em atendimento, captação de parceiros e operação real de mercado.",
+        ],
+      },
+      {
         name: "Teresinha Eiko Shimada",
         specialty: "Mestra de Chá · Sítio Shimada",
         img: teresinha,
@@ -80,15 +89,6 @@ const copy = {
           "Na Tea Mind, integra a Especialização em Neurogastronomia de Chás & Ervas em espanhol, atuando como professora e contribuindo para a expansão e difusão do conhecimento sensorial e neurogastronômico no mercado LATAM.",
         ],
       },
-      {
-        name: "Gaby Godoy",
-        specialty: "Empresária · Experiências com Chá",
-        img: gaby,
-        bio: [
-          "Empresária e especialista em experiências com chá, possui uma trajetória sólida como franqueada da Tea Shop no Rio de Janeiro, unindo gestão, vendas, hospitalidade e o encantamento do cliente.",
-          "Parceira da Tea Mind em eventos gastronômicos, treinamentos e experiências premium, incluindo projetos para o Fairmont Rio de Janeiro Copacabana, Métiers Café na Casa Roberto Marinho, Pâtisserie Le Witt e Peixoto Sushi, integra o programa de aprimoramento Eventos e Experiências com Chá, trazendo sua expertise em atendimento, captação de parceiros e operação real de mercado.",
-        ],
-      },
     ],
   },
   en: {
@@ -110,6 +110,15 @@ const copy = {
         bio: [
           "CEO of PigFi, Carol leads the company combining technology, product and business. At Tea Mind, she acts as a Special Partner in selected in-person events, sensory experiences and innovation initiatives, such as HackaTEA at Tea Fest in Rio.",
           "Her trajectory of over 13 years between tea and business remains present in Tea Mind ecosystem programs and specializations.",
+        ],
+      },
+      {
+        name: "Gaby Godoy",
+        specialty: "Entrepreneur · Tea Experiences",
+        img: gaby,
+        bio: [
+          "Entrepreneur and specialist in tea experiences, she has a solid trajectory as a Tea Shop franchisee in Rio de Janeiro, bringing together management, sales, hospitality and customer enchantment.",
+          "A Tea Mind partner in gastronomic events, training and premium experiences, including projects for the Fairmont Rio de Janeiro Copacabana, Métiers Café at Casa Roberto Marinho, Pâtisserie Le Witt and Peixoto Sushi, she is part of the Tea Events and Experiences enhancement program, contributing her expertise in service, partner sourcing and real market operations.",
         ],
       },
       {
@@ -157,15 +166,6 @@ const copy = {
           "At Tea Mind, she is part of the Specialization in Neurogastronomy of Teas & Herbs in Spanish, teaching and contributing to the expansion of sensory and neurogastronomic knowledge across the LATAM market.",
         ],
       },
-      {
-        name: "Gaby Godoy",
-        specialty: "Entrepreneur · Tea Experiences",
-        img: gaby,
-        bio: [
-          "Entrepreneur and specialist in tea experiences, she has a solid trajectory as a Tea Shop franchisee in Rio de Janeiro, bringing together management, sales, hospitality and customer enchantment.",
-          "A Tea Mind partner in gastronomic events, training and premium experiences, including projects for the Fairmont Rio de Janeiro Copacabana, Métiers Café at Casa Roberto Marinho, Pâtisserie Le Witt and Peixoto Sushi, she is part of the Tea Events and Experiences enhancement program, contributing her expertise in service, partner sourcing and real market operations.",
-        ],
-      },
     ],
   },
   es: {
@@ -187,6 +187,15 @@ const copy = {
         bio: [
           "CEO de PigFi, Carol lidera la empresa uniendo tecnología, producto y negocios. En Tea Mind, actúa como Special Partner en eventos presenciales seleccionados, experiencias sensoriales e iniciativas de innovación, como HackaTEA en Tea Fest in Rio.",
           "Su trayectoria de más de 13 años entre el té y los negocios sigue presente en las formaciones y especializaciones del ecosistema Tea Mind.",
+        ],
+      },
+      {
+        name: "Gaby Godoy",
+        specialty: "Empresaria · Experiencias con Té",
+        img: gaby,
+        bio: [
+          "Empresaria y especialista en experiencias con té, cuenta con una sólida trayectoria como franquiciada de Tea Shop en Rio de Janeiro, uniendo gestión, ventas, hospitalidad y el encantamiento del cliente.",
+          "Partner de Tea Mind en eventos gastronómicos, formaciones y experiencias premium, incluyendo proyectos para el Fairmont Rio de Janeiro Copacabana, Métiers Café en la Casa Roberto Marinho, Pâtisserie Le Witt y Peixoto Sushi, integra el programa de perfeccionamiento Eventos y Experiencias con Té, aportando su expertise en atención, captación de partners y operación real de mercado.",
         ],
       },
       {
@@ -232,15 +241,6 @@ const copy = {
         bio: [
           "Uruguaya y CEO del Projeto Camellia, es profesora, Sommelier de Té y especialista en análisis sensorial y neurogastronomía. Forma alumnos en 11 países, uniendo ciencia, sensibilidad y cultura del té.",
           "En Tea Mind integra la Especialización en Neurogastronomía de Tés & Hierbas en español, actuando como profesora y contribuyendo a la expansión y difusión del conocimiento sensorial y neurogastronómico en el mercado LATAM.",
-        ],
-      },
-      {
-        name: "Gaby Godoy",
-        specialty: "Empresaria · Experiencias con Té",
-        img: gaby,
-        bio: [
-          "Empresaria y especialista en experiencias con té, cuenta con una sólida trayectoria como franquiciada de Tea Shop en Rio de Janeiro, uniendo gestión, ventas, hospitalidad y el encantamiento del cliente.",
-          "Partner de Tea Mind en eventos gastronómicos, formaciones y experiencias premium, incluyendo proyectos para el Fairmont Rio de Janeiro Copacabana, Métiers Café en la Casa Roberto Marinho, Pâtisserie Le Witt y Peixoto Sushi, integra el programa de perfeccionamiento Eventos y Experiencias con Té, aportando su expertise en atención, captación de partners y operación real de mercado.",
         ],
       },
     ],
