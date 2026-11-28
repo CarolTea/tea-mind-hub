@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Calendar, Sparkles, Building2, Heart, ArrowRight } from "lucide-react";
+import { Calendar, Sparkles, Building2, BriefcaseBusiness, ArrowRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { LanguageProvider, useLang } from "@/contexts/LanguageContext";
@@ -7,9 +7,9 @@ import type { Lang } from "@/lib/translations";
 
 const WHATSAPP_NUMBER = "5521981126981";
 const waMessages = {
-  pt: "Olá! Gostaria de saber mais sobre os eventos personalizados, corporativos e temáticos da Tea Mind.",
-  en: "Hi! I'd like to know more about Tea Mind's personalized, corporate and themed events.",
-  es: "¡Hola! Me gustaría saber más sobre los eventos personalizados, corporativos y temáticos de Tea Mind.",
+  pt: "Olá! Gostaria de conversar sobre consultoria, treinamentos ou experiências de marca com a Tea Mind.",
+  en: "Hi! I'd like to discuss consulting, corporate training or brand experiences with Tea Mind.",
+  es: "¡Hola! Me gustaría conversar sobre consultoría, formación corporativa o experiencias de marca con Tea Mind.",
 } as const;
 
 const Fade = ({ children, delay = 0, className = "" }: { children: ReactNode; delay?: number; className?: string }) => {
@@ -42,106 +42,106 @@ const HeroBackground = () => (
 const eventsT = {
   pt: {
     hero: {
-      eyebrow: "Tea Mind Eventos, Treinamentos, Palestras",
-      title: "Experiências de chá que viram linguagem de marca, conexão e memória.",
-      subtitle: "Eventos personalizados, experiências sensoriais, treinamentos para o setor de A&B & palestras corporativas. Da concepção à experiência final, criamos encontros únicos com curadoria sensorial de chás de luxo.",
+      eyebrow: "Tea Mind Corporativo, Consultoria, Treinamentos, Experiências",
+      title: "Inteligência de mercado e experiências de marca através do chá.",
+      subtitle: "Consultoria para novos negócios e marcas internacionais no Brasil. Treinamentos, palestras sensoriais e experiências exclusivas para marcas de alto valor.",
       cta: "Falar no WhatsApp",
       portfolioCta: "Conheça Nosso Portfólio",
     },
     intro: {
-      title: "Cada evento é um universo sensorial construído sob medida.",
-      text: "Mais do que servir chá, criamos atmosferas que envolvem o público em uma experiência completa, técnica, estética e emocional. Trabalhamos com profundidade de repertório, refinamento e visão de negócio para entregar encontros memoráveis.",
+      title: "Visão estratégica. Expressão sensorial.",
+      text: "Conectamos conhecimento do mercado brasileiro, cultura do chá e narrativa de marca para orientar negócios e criar experiências com identidade.",
     },
     types: {
       title: "Formatos",
       items: [
-        { icon: Sparkles, title: "Eventos Personalizados", text: "Para celebrações privadas, lançamentos e ocasiões especiais que pedem uma experiência sensorial única." },
-        { icon: Building2, title: "Palestras Corporativas", text: "Uma pausa sensorial com chás de luxo no ambiente de trabalho. Para equipes, clientes estratégicos e parceiros que valorizam a sofisticação em ações de bem-estar, integração e qualidade de vida." },
-        { icon: Heart, title: "Eventos Temáticos", text: "Encontros com narrativa autoral que conectam chá, cultura, gastronomia e experiência de marca." },
+        { icon: BriefcaseBusiness, title: "Consultoria Estratégica & Inteligência de Mercado", text: "Avaliamos portfólios à luz das tendências de consumo e das preferências do consumidor brasileiro. Orientamos novas empresas de chá e marcas internacionais na entrada no Brasil, da adaptação da oferta à construção e ao posicionamento da marca." },
+        { icon: Building2, title: "Treinamentos & Palestras Corporativas", text: "Palestras sensoriais que utilizam o chá como ferramenta de bem-estar no ambiente de trabalho. Treinamentos sob medida para equipes corporativas, hotelaria e setor de A&B." },
+        { icon: Sparkles, title: "Experiências Sensoriais & Narrativa de Marca", text: "Criamos atmosferas sensoriais memoráveis com curadoria de chás raros e narrativa autoral. Traduzimos a identidade de marcas, coleções e lançamentos em experiências de degustação, nas quais cada chá expressa um conceito." },
       ],
     },
     diff: {
       title: "Por que escolher a Tea Mind",
       items: [
-        "Curadoria sensorial assinada por especialistas reconhecidas no mercado do chá",
-        "Narrativa autoral que conecta cada experiência ao propósito da marca ou ocasião",
-        "Padrão premium de execução, do conceito ao detalhe final",
-        "Mais de uma década construindo o mercado do chá no Brasil",
+        "Mais de 13 anos de atuação no mercado do chá, com visão nacional e internacional",
+        "Conhecimento do consumidor brasileiro e leitura estratégica de portfólio",
+        "Curadoria técnica e narrativas de marca traduzidas em experiências sensoriais",
+        "Rigor e sofisticação na execução para marcas de alto valor",
       ],
     },
     closing: {
-      title: "Vamos criar a sua experiência.",
-      text: "Conte sobre o seu projeto e desenhamos um evento à altura da sua marca, ocasião ou celebração.",
+      title: "Vamos dar forma ao seu próximo projeto.",
+      text: "Da estratégia de mercado à experiência de marca, converse com a nossa equipe.",
       cta: "Falar no WhatsApp",
     },
   },
   en: {
     hero: {
-      eyebrow: "Tea Mind Events, Trainings, Talks",
-      title: "Tea experiences that become brand language, connection and memory.",
-      subtitle: "Personalized events, sensory experiences, training for the F&B sector & corporate talks. From concept to execution, we craft unique gatherings with luxury tea sensory curation.",
+      eyebrow: "Tea Mind Corporate, Consulting, Training, Experiences",
+      title: "Market intelligence and brand experiences through tea.",
+      subtitle: "Consulting for new ventures and international brands entering Brazil. Corporate training, sensory talks and exclusive experiences for high-value brands.",
       cta: "Chat on WhatsApp",
       portfolioCta: "See Our Portfolio",
     },
     intro: {
-      title: "Every event is a sensory universe built to measure.",
-      text: "More than serving tea, we create atmospheres that immerse audiences in a complete experience, technical, aesthetic and emotional. We work with depth of repertoire, refinement and business vision to deliver memorable gatherings.",
+      title: "Strategic vision. Sensory expression.",
+      text: "We combine Brazilian market expertise, tea culture and brand storytelling to guide businesses and create distinctive experiences.",
     },
     types: {
       title: "Formats",
       items: [
-        { icon: Sparkles, title: "Personalized Events", text: "For private celebrations, launches and special occasions that call for a unique sensory experience." },
-        { icon: Building2, title: "Corporate Talks", text: "A sensory pause with luxury teas in the workplace. For teams, strategic clients and partners who value sophistication in wellness, integration and quality of life initiatives." },
-        { icon: Heart, title: "Themed Events", text: "Gatherings with signature narrative that connect tea, culture, gastronomy and brand experience." },
+        { icon: BriefcaseBusiness, title: "Strategic Consulting & Market Intelligence", text: "We assess product portfolios against consumption trends and Brazilian consumer preferences. We guide new tea businesses and international brands entering Brazil, from adapting their product offering to building and positioning their brand for the local market." },
+        { icon: Building2, title: "Corporate Training & Sensory Talks", text: "Sensory talks that use tea as a tool for workplace well-being. Tailored training for corporate teams, hospitality and the F&B sector." },
+        { icon: Sparkles, title: "Sensory Experiences & Brand Storytelling", text: "We create memorable sensory atmospheres through rare tea curation and original storytelling. We translate brand identities, collections and launches into tasting experiences, where each tea expresses a concept." },
       ],
     },
     diff: {
       title: "Why choose Tea Mind",
       items: [
-        "Sensory curation signed by recognized specialists in the tea market",
-        "Signature narrative connecting each experience to brand or occasion purpose",
-        "Premium execution standard, from concept to final detail",
-        "Over a decade building the tea market in Brazil",
+        "Over 13 years in the tea market, with Brazilian and international insight",
+        "Brazilian consumer expertise and strategic portfolio assessment",
+        "Technical curation and brand stories translated into sensory experiences",
+        "Precision and sophistication in execution for high-value brands",
       ],
     },
     closing: {
-      title: "Let's create your experience.",
-      text: "Tell us about your project and we'll design an event worthy of your brand, occasion or celebration.",
+      title: "Let's shape your next project.",
+      text: "From market strategy to brand experience, speak with our team.",
       cta: "Chat on WhatsApp",
     },
   },
   es: {
     hero: {
-      eyebrow: "Tea Mind Eventos, Entrenamientos, Charlas",
-      title: "Experiencias de té que se convierten en lenguaje de marca, conexión y memoria.",
-      subtitle: "Eventos personalizados, experiencias sensoriales, entrenamientos para el sector de A&B y charlas corporativas. De la concepción a la ejecución, creamos encuentros únicos con curaduría sensorial de tés de lujo.",
+      eyebrow: "Tea Mind Corporativo, Consultoría, Formación, Experiencias",
+      title: "Inteligencia de mercado y experiencias de marca a través del té.",
+      subtitle: "Consultoría para nuevos negocios y marcas internacionales en Brasil. Formación, charlas sensoriales y experiencias exclusivas para marcas de alto valor.",
       cta: "Hablar por WhatsApp",
       portfolioCta: "Conoce Nuestro Portafolio",
     },
     intro: {
-      title: "Cada evento es un universo sensorial construido a medida.",
-      text: "Más que servir té, creamos atmósferas que envuelven al público en una experiencia completa, técnica, estética y emocional. Trabajamos con profundidad de repertorio, refinamiento y visión de negocio para entregar encuentros memorables.",
+      title: "Visión estratégica. Expresión sensorial.",
+      text: "Conectamos conocimiento del mercado brasileño, cultura del té y narrativa de marca para orientar negocios y crear experiencias con identidad.",
     },
     types: {
       title: "Formatos",
       items: [
-        { icon: Sparkles, title: "Eventos Personalizados", text: "Para celebraciones privadas, lanzamientos y ocasiones especiales que requieren una experiencia sensorial única." },
-        { icon: Building2, title: "Charlas Corporativas", text: "Una pausa sensorial con tés de lujo en el ambiente de trabajo. Para equipos, clientes estratégicos y socios que valoran la sofisticación en acciones de bienestar, integración y calidad de vida." },
-        { icon: Heart, title: "Eventos Temáticos", text: "Encuentros con narrativa de autor que conectan té, cultura, gastronomía y experiencia de marca." },
+        { icon: BriefcaseBusiness, title: "Consultoría Estratégica & Inteligencia de Mercado", text: "Evaluamos portafolios según las tendencias de consumo y las preferencias del consumidor brasileño. Orientamos nuevas empresas de té y marcas internacionales en su entrada en Brasil, desde la adaptación de la oferta hasta la creación y el posicionamiento de la marca." },
+        { icon: Building2, title: "Formación & Charlas Corporativas", text: "Charlas sensoriales que utilizan el té como herramienta de bienestar en el entorno laboral. Formación a medida para equipos corporativos, hotelería y el sector de A&B." },
+        { icon: Sparkles, title: "Experiencias Sensoriales & Narrativa de Marca", text: "Creamos atmósferas sensoriales memorables con curaduría de tés raros y narrativa de autor. Traducimos la identidad de marcas, colecciones y lanzamientos en experiencias de degustación, donde cada té expresa un concepto." },
       ],
     },
     diff: {
       title: "Por qué elegir Tea Mind",
       items: [
-        "Curaduría sensorial firmada por especialistas reconocidas en el mercado del té",
-        "Narrativa de autor que conecta cada experiencia al propósito de marca u ocasión",
-        "Estándar premium de ejecución, del concepto al detalle final",
-        "Más de una década construyendo el mercado del té en Brasil",
+        "Más de 13 años en el mercado del té, con visión nacional e internacional",
+        "Conocimiento del consumidor brasileño y evaluación estratégica de portafolio",
+        "Curaduría técnica y narrativas de marca traducidas en experiencias sensoriales",
+        "Rigor y sofisticación en la ejecución para marcas de alto valor",
       ],
     },
     closing: {
-      title: "Vamos a crear tu experiencia.",
-      text: "Cuéntanos sobre tu proyecto y diseñamos un evento a la altura de tu marca, ocasión o celebración.",
+      title: "Demos forma a tu próximo proyecto.",
+      text: "De la estrategia de mercado a la experiencia de marca, conversa con nuestro equipo.",
       cta: "Hablar por WhatsApp",
     },
   },
