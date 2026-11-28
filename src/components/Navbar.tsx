@@ -47,14 +47,14 @@ const Navbar = () => {
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-12 py-4">
         <button onClick={() => navigate(lang === "en" ? "/" : `/${lang}`)} className="flex items-center gap-3 cursor-pointer">
           <img src={teaMindLogo} alt="Tea Mind Business Hub" className="h-14 w-auto" />
-          <span className="hidden sm:inline font-serif text-lg font-medium text-foreground tracking-wide">Tea Mind Business Hub</span>
+          <span className="hidden xl:inline whitespace-nowrap font-serif text-base font-medium text-foreground tracking-wide">Tea Mind Business Hub</span>
         </button>
 
         {/* Desktop nav */}
-        <ul className="hidden lg:flex items-center gap-7">
+        <ul className="hidden lg:flex items-center gap-4 whitespace-nowrap">
           {/* About */}
           <li>
-            <Link to={aboutRoutes[lang]} className="text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300">
+            <Link to={aboutRoutes[lang]} className="whitespace-nowrap text-xs xl:text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300">
               {t.nav.about}
             </Link>
           </li>
@@ -67,7 +67,7 @@ const Navbar = () => {
           >
             <Link
               to={programsRoute}
-              className="text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300 inline-flex items-center gap-1"
+              className="whitespace-nowrap text-xs xl:text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300 inline-flex items-center gap-1"
             >
               {t.nav.programs}
               <svg className={`w-3 h-3 transition-transform duration-300 ${programsOpen ? "rotate-180" : ""}`} viewBox="0 0 12 12" fill="none">
@@ -121,7 +121,7 @@ const Navbar = () => {
 
           {otherLinks.map((link) => (
             <li key={link.label}>
-              <Link to={link.href} className="text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300">
+              <Link to={link.href} className="whitespace-nowrap text-xs xl:text-sm font-sans tracking-wider uppercase text-foreground/80 hover:text-foreground transition-colors duration-300">
                 {link.label}
               </Link>
             </li>
