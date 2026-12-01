@@ -97,7 +97,8 @@ const Navbar = () => {
                           {group.items.map((item) => (
                             <li key={item.anchor}>
                               <Link
-                                to={`${programsRoute}#${item.anchor}`}
+                                reloadDocument={item.anchor === "next-move-2027"}
+                                to={item.anchor === "next-move-2027" ? "/pt/the-next-move-2027.html" : `${programsRoute}#${item.anchor}`}
                                 onClick={() => setProgramsOpen(false)}
                                 className="font-sans text-xs tracking-wide text-foreground/70 hover:text-foreground transition-colors duration-300 leading-relaxed block"
                               >
@@ -185,7 +186,8 @@ const Navbar = () => {
                           {group.items.map((item) => (
                             <li key={item.anchor}>
                               <Link
-                                to={`${programsRoute}#${item.anchor}`}
+                                reloadDocument={item.anchor === "next-move-2027"}
+                                to={item.anchor === "next-move-2027" ? "/pt/the-next-move-2027.html" : `${programsRoute}#${item.anchor}`}
                                 onClick={() => { setMenuOpen(false); setMobileProgramsOpen(false); }}
                                 className="font-sans text-xs tracking-wide text-foreground/60 hover:text-foreground"
                               >

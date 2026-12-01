@@ -344,6 +344,17 @@ const ProgramsContent = () => {
               {category.programs.map((program, i) => {
                 // alternate fundo dentro da categoria, começando oposto ao divider
                 const isDark = (catIdx + i + 1) % 2 === 0;
+                if (program.id === "next-move-2027") {
+                  return (
+                    <section key={program.id} id={program.id} className="bg-primary text-primary-foreground py-20 px-6 text-center">
+                      <h2 className="font-serif text-4xl mb-6">{program.title}</h2>
+                      <p className="mb-6">{program.mainDescription}</p>
+                      <a className="text-accent underline" href="/pt/the-next-move-2027.html">
+                        {{ pt: "Conhecer a mentoria", en: "Explore the program (Portuguese)", es: "Conocer la mentoría (portugués)" }[lang]}
+                      </a>
+                    </section>
+                  );
+                }
                 if (program.comingSoon) {
                   return (
                     <ComingSoonSection

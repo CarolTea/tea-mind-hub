@@ -39,7 +39,7 @@ export const translations = {
           label: "Programas de Aceleração",
           items: [
             { label: "Arquitetura Comercial do Chá", anchor: "arquitetura-comercial" },
-            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
+            { label: "The Next Move 2027", anchor: "next-move-2027", comingSoon: false },
           ],
         },
         comingSoonLabel: "em breve",
@@ -133,7 +133,7 @@ export const translations = {
             "Diagnóstico estratégico e estruturação para empreendedores que já iniciaram e precisam reorganizar a base do negócio.",
           items: [
             { id: "arquitetura-comercial", title: "Arquitetura Comercial do Chá", description: `${String(commercialArchitecture.sessionCount).padStart(2, "0")} encontros práticos para organizar sua marca, narrativa e apresentação comercial.` },
-            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Novo programa de aceleração da Tea Mind.", comingSoon: true },
+            { id: "next-move-2027", title: "The Next Move 2027", description: "Novo programa de aceleração da Tea Mind.", comingSoon: false },
           ],
         },
       ],
@@ -371,7 +371,7 @@ export const translations = {
           label: "Acceleration Programs",
           items: [
             { label: "Commercial Architecture for Tea", anchor: "arquitetura-comercial" },
-            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
+            { label: "The Next Move 2027", anchor: "next-move-2027", comingSoon: false },
           ],
         },
         comingSoonLabel: "coming soon",
@@ -465,7 +465,7 @@ export const translations = {
             "Strategic diagnosis and structuring for entrepreneurs who have already started and need to reorganize the foundation of the business.",
           items: [
             { id: "arquitetura-comercial", title: "Commercial Architecture for Tea", description: `${String(commercialArchitecture.sessionCount).padStart(2, "0")} hands-on sessions to organize your brand, narrative and commercial presentation.` },
-            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Tea Mind's new acceleration program.", comingSoon: true },
+            { id: "next-move-2027", title: "The Next Move 2027", description: "Tea Mind's new acceleration program.", comingSoon: false },
           ],
         },
       ],
@@ -704,7 +704,7 @@ export const translations = {
           label: "Programas de Aceleración",
           items: [
             { label: "Arquitectura Comercial del Té", anchor: "arquitetura-comercial" },
-            { label: "Next Move 2027", anchor: "next-move-2027", comingSoon: true },
+            { label: "The Next Move 2027", anchor: "next-move-2027", comingSoon: false },
           ],
         },
         comingSoonLabel: "próximamente",
@@ -798,7 +798,7 @@ export const translations = {
             "Diagnóstico estratégico y estructuración para emprendedores que ya iniciaron y necesitan reorganizar la base del negocio.",
           items: [
             { id: "arquitetura-comercial", title: "Arquitectura Comercial del Té", description: `${String(commercialArchitecture.sessionCount).padStart(2, "0")} encuentros prácticos para organizar tu marca, narrativa y presentación comercial.` },
-            { id: "next-move-2027", title: "Tea Mind Next Move 2027", description: "Nuevo programa de aceleración de Tea Mind.", comingSoon: true },
+            { id: "next-move-2027", title: "The Next Move 2027", description: "Nuevo programa de aceleración de Tea Mind.", comingSoon: false },
           ],
         },
       ],

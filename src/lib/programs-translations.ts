@@ -361,7 +361,7 @@ const ptCategories: ProgramCategory[] = [
       },
       {
         id: "next-move-2027",
-        title: "Tea Mind Next Move 2027",
+        title: "The Next Move 2027",
         shortDescription: "Novo programa de aceleração da Tea Mind. Em breve.",
         mainDescription:
           "Um novo programa de aceleração para quem quer se posicionar com estratégia no próximo ciclo do mercado do chá.",
@@ -374,7 +374,7 @@ const ptCategories: ProgramCategory[] = [
         directionTitle: "",
         directionText: "",
         cta: ptCommon.cta,
-        comingSoon: true,
+        comingSoon: false,
       },
     ],
   },
@@ -656,7 +656,7 @@ const enCategories: ProgramCategory[] = [
       },
       {
         id: "next-move-2027",
-        title: "Tea Mind Next Move 2027",
+        title: "The Next Move 2027",
         shortDescription: "Tea Mind's new acceleration program. Coming soon.",
         mainDescription:
           "A new acceleration program for those who want to position themselves strategically in the next cycle of the tea market.",
@@ -669,7 +669,7 @@ const enCategories: ProgramCategory[] = [
         directionTitle: "",
         directionText: "",
         cta: enCommon.cta,
-        comingSoon: true,
+        comingSoon: false,
       },
     ],
   },
@@ -951,7 +951,7 @@ const esCategories: ProgramCategory[] = [
       },
       {
         id: "next-move-2027",
-        title: "Tea Mind Next Move 2027",
+        title: "The Next Move 2027",
         shortDescription: "Nuevo programa de aceleración de Tea Mind. Próximamente.",
         mainDescription:
           "Un nuevo programa de aceleración para quienes quieren posicionarse con estrategia en el próximo ciclo del mercado del té.",
@@ -964,7 +964,7 @@ const esCategories: ProgramCategory[] = [
         directionTitle: "",
         directionText: "",
         cta: esCommon.cta,
-        comingSoon: true,
+        comingSoon: false,
       },
     ],
   },

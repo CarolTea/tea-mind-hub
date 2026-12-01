@@ -10,6 +10,10 @@ const Programs = () => {
   const navigate = useNavigate();
 
   const goToProgram = (programId: string) => {
+    if (programId === "next-move-2027") {
+      window.location.assign("/pt/the-next-move-2027.html");
+      return;
+    }
     navigate(`${programsRoutes[lang]}#${programId}`);
   };
 
