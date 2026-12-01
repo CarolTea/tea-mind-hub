@@ -22,8 +22,8 @@ export const translations = {
         profissionalizantes: {
           label: "Programas Profissionalizantes",
           items: [
-            { label: "Tea Mind Atuação com Chá", anchor: "atuacao" },
-            { label: "Tea Mind Laboratório de Marcas de Chá", anchor: "laboratorio" },
+            { label: "Atuação com Chá – Sommelier", anchor: "atuacao" },
+            { label: "Laboratório de Marcas – Tea Blender", anchor: "laboratorio" },
             { label: "Tea Mind Full Experience", anchor: "full-experience" },
           ],
         },
@@ -301,8 +301,8 @@ export const translations = {
       programsTitle: "Programas",
       innovationsTitle: "Inovações",
       programsList: [
-        "Atuação com Chá",
-        "Laboratório de Marcas",
+        "Atuação com Chá – Sommelier",
+        "Laboratório de Marcas – Tea Blender",
         "Arquitetura Comercial do Chá",
         "Full Experience",
         "Neurogastronomia",
@@ -354,8 +354,8 @@ export const translations = {
         profissionalizantes: {
           label: "Professional Programs",
           items: [
-            { label: "Tea Mind Working with Tea", anchor: "atuacao" },
-            { label: "Tea Mind Tea Brand Lab", anchor: "laboratorio" },
+            { label: "Working with Tea – Tea Sommelier", anchor: "atuacao" },
+            { label: "Tea Brand Lab – Tea Blender", anchor: "laboratorio" },
             { label: "Tea Mind Full Experience", anchor: "full-experience" },
           ],
         },
@@ -634,8 +634,8 @@ export const translations = {
       programsTitle: "Programs",
       innovationsTitle: "Innovations",
       programsList: [
-        "Working with Tea",
-        "Tea Brand Lab",
+        "Working with Tea – Tea Sommelier",
+        "Tea Brand Lab – Tea Blender",
         "Commercial Architecture for Tea",
         "Full Experience",
         "Neurogastronomy",
@@ -687,8 +687,8 @@ export const translations = {
         profissionalizantes: {
           label: "Programas Profesionales",
           items: [
-            { label: "Tea Mind Actuación con Té", anchor: "atuacao" },
-            { label: "Tea Mind Laboratorio de Marcas de Té", anchor: "laboratorio" },
+            { label: "Actuación con Té – Sommelier", anchor: "atuacao" },
+            { label: "Laboratorio de Marcas – Tea Blender", anchor: "laboratorio" },
             { label: "Tea Mind Full Experience", anchor: "full-experience" },
           ],
         },
@@ -967,8 +967,8 @@ export const translations = {
       programsTitle: "Programas",
       innovationsTitle: "Innovaciones",
       programsList: [
-        "Actuación con Té",
-        "Laboratorio de Marcas",
+        "Actuación con Té – Sommelier",
+        "Laboratorio de Marcas – Tea Blender",
         "Arquitectura Comercial del Té",
         "Full Experience",
         "Neurogastronomía",
