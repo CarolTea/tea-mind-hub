@@ -20,10 +20,10 @@ const GrandesChasTeaser = () => {
         alt=""
         loading="lazy"
         decoding="async"
-        className="pointer-events-none absolute inset-x-0 bottom-0 -z-20 h-[62%] w-full object-cover object-[74%_55%] sm:h-full sm:object-[center_56%]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 -z-20 h-[62%] w-full object-cover object-[74%_55%] sm:left-auto sm:right-0 sm:h-full sm:w-[min(100%,1500px)] sm:object-[85%_30%] sm:[mask-image:linear-gradient(to_right,transparent,black_26%)]"
       />
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,#f3efe7_0%,#f3efe7_40%,#f3efe7d9_52%,#f3efe700_77%)] sm:bg-[linear-gradient(90deg,#f3efe7_0%,#f3efe7ef_25%,#f3efe750_49%,#f3efe700_67%)]" />
-      <div className="mx-auto max-w-[1480px] px-6 pb-[68vw] pt-9 sm:px-10 sm:py-14 lg:px-[5%] lg:py-[4.25rem]">
+      <div className="mx-auto max-w-[1480px] px-6 pb-[68vw] pt-9 sm:px-10 sm:py-16 lg:px-[5%] lg:py-24 xl:py-[6.5rem]">
         <div className="w-full sm:w-[65%] lg:w-[61%]">
           <p className="font-sans text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-[#735c29] sm:text-xs">{text.presents}</p>
           <h2 id="grandes-chas-title" lang="pt-BR" className="mt-4 font-serif font-medium sm:mt-6">
