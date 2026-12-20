@@ -2,6 +2,7 @@ import { LanguageProvider } from "@/contexts/LanguageContext";
 import type { Lang } from "@/lib/translations";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import GrandesChasTeaser from "@/components/GrandesChasTeaser";
 import Positioning from "@/components/Positioning";
 import Programs from "@/components/Programs";
 import SocialProof from "@/components/SocialProof";
@@ -17,6 +18,7 @@ const Index = ({ lang = "en" }: { lang?: Lang }) => {
         <Navbar />
         <main>
           <Hero />
+          <GrandesChasTeaser />
           <Positioning />
           <Programs />
           <SocialProof />
