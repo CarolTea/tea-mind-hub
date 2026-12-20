@@ -37,7 +37,7 @@ const GrandesChasTeaser = () => {
           <a
             href={launchPage}
             hrefLang="pt-BR"
-            className="mt-6 inline-flex min-h-11 items-center gap-3 border border-[#967733] bg-[#c6a75e] px-5 py-3 font-sans text-sm font-semibold text-[#1c2b22] transition-colors hover:bg-[#dbbe7c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground sm:mt-8"
+            className="mt-6 inline-flex min-h-11 items-center gap-2 border border-[#967733] bg-[#c6a75e] px-3.5 py-2 font-sans text-xs font-semibold sm:gap-3 sm:px-5 sm:py-3 sm:text-sm text-[#1c2b22] transition-colors hover:bg-[#dbbe7c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground sm:mt-8"
           >
             {text.link}<span aria-hidden="true">→</span>
           </a>
