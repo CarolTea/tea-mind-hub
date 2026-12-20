@@ -258,7 +258,14 @@
 .sensory-upper{position:relative;isolation:isolate}
 .sensory-upper__art{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;mask-image:linear-gradient(to bottom,#000 0%,#000 81%,transparent 100%)}
 .sensory-upper__art .sensory-section__teapot{width:clamp(216px,37.2%,372px);top:-21px;right:0;opacity:.26;max-width:none}
-@media(max-width:720px){.sensory-upper__art .sensory-section__teapot{width:66%;top:-10px;right:-13%;opacity:.10}}
+@media(max-width:720px){
+ .sensory-upper{display:flex;flex-direction:column}
+ .sensory-upper__art{position:relative;inset:auto;order:1;z-index:0;height:clamp(100px,32vw,146px);margin:-7px 0 12px;mask-image:linear-gradient(to bottom,#000 0%,#000 77%,transparent 100%)}
+ .sensory-upper__art .sensory-section__teapot{width:clamp(158px,52vw,220px);top:-22px;left:50%;right:auto;transform:translateX(-50%);opacity:.50}
+ .sensory-upper>.sensory-pair{order:2}
+ .sensory-divider{gap:8px;margin:16px 0}
+ .sensory-divider svg{width:min(78%,300px);flex:0 0 auto}
+}
 </style><style id="comparison-gold">.compare .comparison thead th:not(.comparison-featured){background:#dfcd9d;border-color:#b49a60}.compare .comparison thead th.comparison-featured{background:var(--gold)}</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%231c2b22%22%2F%3E%3Cpath%20d%3D%22M7%2027C10%2020%2015%2014%2024%208M11%2021C5%2020%203%2014%204%2010c6%201%209%206%207%2011Zm4-4C15%208%2021%205%2029%204c-2%207-6%2013-14%2013Z%22%20fill%3D%22%23c6a75e%22%20fill-opacity%3D%22.83%22%20stroke%3D%22%23eed38f%22%20stroke-width%3D%221.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E"><style id="pre-reserva-estilo">
 .card .pre-reg-date{color:#79591c;font:400 1.13rem/1.38 Georgia,serif;margin:0 0 8px}
 .card .pre-reserva-investment{border-top:1px solid var(--rule);padding-top:14px;margin-top:17px}
